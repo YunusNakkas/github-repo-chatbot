@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chatbot - Asistanım</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chatbot-container">
+        <!-- Header -->
+        <div class="chat-header">
+            <div class="header-content">
+                <div class="bot-avatar">🤖</div>
+                <div class="header-text">
+                    <h1>AI Assistant</h1>
+                    <p class="status">
+                        <span class="status-dot"></span>
+                        Çevrimiçi
+                    </p>
+                </div>
+            </div>
+            <button class="clear-btn" id="clearBtn" title="Sohbeti temizle">
+                🗑️
+            </button>
+        </div>
+
+        <!-- Mesajlar -->
+        <div class="messages-container" id="messagesContainer">
+            <div class="empty-state">
+                <div class="empty-state-icon">✨</div>
+                <h2>Merhaba! Ben senin AI asistanın</h2>
+                <p>Aşağıya bir soru yaz ve hemen yardımcı olayım!</p>
+                <div class="suggestion-chips">
+                    <button class="chip" data-message="Python nedir?">🐍 Python nedir?</button>
+                    <button class="chip" data-message="JavaScript nasıl öğrenilir?">📜 JS öğrenmek</button>
+                    <button class="chip" data-message="Git komutları neler?">🔧 Git komutları</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Input -->
+        <div class="input-container">
+            <input 
+                type="text" 
+                id="messageInput" 
+                placeholder="Bir soru yaz..."
+                autocomplete="off"
+                maxlength="500"
+            >
+            <button class="send-btn" id="sendBtn" title="Gönder">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
